@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Periódico Digital</title>
+
+    <!--adding the fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!--adding icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="icon" type="image/x-icon" href="/images/icons8-news-50.png"/>
+</head>
+<body>
+    <header>
+        <img src="/images/logo_news.png" alt="Logo Fake News"/>
+
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#" class="selected">Mundo</a></li>
+                <li><a href="#">Política</a></li>
+                <li><a href="#">Negocios</a></li>
+                <li><a href="#">Tecnología</a></li>
+                <li><a href="#">Ciencia</a></li>
+                <li><a href="#">Deportes</a></li>
+                <li><a href="#">Arte</a></li>
+            </ul>
+        </nav>
+
+        <div id="search-container">
+            <input type="text" id="search-bar" placeholder="Buscar...">
+            <button id="search-button">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+            </button>
+        </div>
+
+    
+
+    </header>
+
+    <main>
+        <h1>Mundo</h1>
+        <!-- Noticia principal -->
+        <article class="news-main">
+            <a href="noticia-principal.html">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Noticia principal">
+                <h2>Título de la Noticia Principal</h1>
+                <p>Este es el contenido de la noticia principal. Contiene información importante y relevante.</p>
+            </a>
+        </article>
+
+        <!-- Otras noticias -->
+        <article class="news">
+            <a href="noticia-tecnologia.html">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="Tecnología">
+                <h3>Última Hora: Tecnología</h2>
+                <p>Hoy se ha anunciado un gran avance en inteligencia artificial...</p>
+            </a>
+        </article>
+
+        <article class="news">
+            <a href="noticia-deportes.html">
+                <img src="https://images.unsplash.com/photo-1505843277352-5b3b1ae5b16b?auto=format&fit=crop&w=400&q=80" alt="Deportes">
+                <h3>Actualización Deportiva</h2>
+                <p>El equipo local logró una sorprendente victoria en la final de anoche...</p>
+            </a>
+        </article>
+
+        <article class="news">
+            <a href="noticia-clima.html">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Clima">
+                <h3>Reporte del Clima</h2>
+                <p>Esta semana traerá temperaturas cálidas y lluvias ocasionales en la región...</p>
+            </a>
+        </article>
+
+        <article class="news">
+            <a href="noticia-entretenimiento.html">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=80" alt="Entretenimiento">
+                <h3>Titulares de Entretenimiento</h2>
+                <p>Una nueva película de gran éxito llega a los cines este fin de semana y los fans están emocionados...</p>
+            </a>
+        </article>
+
+        <article class="news">
+            <a href="noticia-economia.html">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80" alt="Economía">
+                <h3>Perspectivas Económicas</h2>
+                <p>Expertos predicen un crecimiento estable en la economía global a pesar de los desafíos recientes...</p>
+            </a>
+        </article>
+    </main>
+    <aside>
+        <h2>Últimas Noticias</h2>
+        <ul id="latest-news">
+            <li><a href="#">⚡ Descubren nueva tecnología de baterías que triplica la autonomía</a></li>
+            <li><a href="#">🌍 América Latina se prepara para el próximo fenómeno climático</a></li>
+            <li><a href="#">💻 UTP lanza programa de innovación en inteligencia artificial</a></li>
+            <li><a href="#">🎭 Festival cultural internacional llega a la ciudad</a></li>
+            <li><a href="#">⚽ Resultados de la última fecha de la liga nacional</a></li>
+        </ul>
+
+        <div class="ad">
+            <a href="https://share.google/SEb0LQwqSw1huDEMY" target="_blank">
+                <img src="/images/pecado_Ad.webp"/>
+            </a>
+            
+            <p style="font-weight: 300; font-size: 12px;">Publicidad</p>
+
+            <div id="subscribe-ad">
+                <p>¡Compra tu suscripción premium y accede a noticias exclusivas sin anuncios!</p>
+                <button>Suscribirme</button>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <div id="footer-info-page">
+            <p>&copy; 2025 Fake News UTP. Todos los derechos reservados.</p>
+
+            <nav>
+                <a href="#">Política de privacidad</a> |
+                <a href="#">Términos y condiciones</a> |
+                <a href="#">Contacto</a> 
+            </nav>
+
+            <p id="social-media-info">Síguenos en: 
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a> · 
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a> · 
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+            </p>
+
+        </div>
+        
+        <div>
+            <p>Desarrolado por: <strong><a> arachoxs </a> & <a>Salgadinibananini</a></strong></p>
+        </div>
+    </footer>
+
+</body>
+</html>
